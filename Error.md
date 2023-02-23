@@ -1,0 +1,2 @@
+RuntimeException vs Exception
+
