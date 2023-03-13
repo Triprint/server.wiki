@@ -15,11 +15,11 @@
 **## 페이징 정보가 둘 이상인 경우**
 ### 접두사로 구분합니다.
 ### `@Qualifier`에 접두사명 추가하여 사용할 수 있습니다.
-***//
+```
 public String list(
  @Qualifier("post") Pageable memberPageable,
  @Qualifier("member") Pageable orderPageable, ... 
-//***
+```
 그러나 복잡한 경우에는 sort조건을 별도록 넘기는 것이 좋습니다.
 
 여러개의 칼럼을 정렬 기준으로 설정하기 위해서는 `@SortDefault`를 사용하여 다중컬럼으로 정렬할 수 있습니다.
@@ -31,7 +31,7 @@ public String list(
 `@SortDefault` 내부에 선언된 `@SortDefaults`을 사용하여 다음과 같이 사용할 수 있습니다.
 `@SortDefaults`은 여러 개의 `@SortDefault`를 사용하기 위한 Wrapper어노테이션이라고 명시되어 있습니다.
 ![@SortDefaults](https://raw.githubusercontent.com/Shane-Park/mdblog/main/backend/spring/multi-field-default-sorting.assets/image-20220917223710213.png)
-
+```
 @GetMapping
 public ApiResponse findAll(
   @SortDefault.SortDefaults({
@@ -45,6 +45,7 @@ public ApiResponse findAll(
                    pageable,
                    result.getTotalElements()));
 }
+```
 
 
 
