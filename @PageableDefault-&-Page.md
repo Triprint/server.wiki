@@ -1,4 +1,4 @@
-**## `PageableDefault`?**
+## `PageableDefault`?
 `Pageable` 객체 앞에 `@PageableDefault`를 사용하여 # 기본값을 설정하는 어노테이션입니다.
 
 **## `Pageable`의 동작원리**
