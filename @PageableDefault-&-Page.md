@@ -13,8 +13,8 @@
 
 
 **## 페이징 정보가 둘 이상인 경우**
-# 접두사로 구분합니다.
-# `@Qualifier`에 접두사명 추가하여 사용할 수 있습니다.
+### 접두사로 구분합니다.
+### `@Qualifier`에 접두사명 추가하여 사용할 수 있습니다.
 ***//
 public String list(
  @Qualifier("post") Pageable memberPageable,
